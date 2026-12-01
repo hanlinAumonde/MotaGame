@@ -1,14 +1,14 @@
 package com.demo.mota.content;
 
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.TileType;
-import com.demo.mota.engine.enums.WallType;
+import com.demo.mota.engine.item.KeyColor;
 import com.demo.mota.engine.map.GameMap;
 import com.demo.mota.engine.map.Position;
-import com.demo.mota.engine.map.floor.FloorDefinition;
 import com.demo.mota.engine.map.floor.FloorDefinition.Placement;
+import com.demo.mota.engine.map.floor.FloorDefinition;
 import com.demo.mota.engine.map.floor.FloorSource;
 import com.demo.mota.engine.map.floor.TileSpec;
+import com.demo.mota.engine.map.tile.TileType;
+import com.demo.mota.engine.map.tile.WallType;
 import com.fasterxml.jackson.core.type.TypeReference;
 
 import java.util.ArrayList;

@@ -1,7 +1,6 @@
 package com.demo.mota.ui.kit;
 
 import com.demo.mota.engine.skill.Skill;
-import com.demo.mota.ui.Fonts;
 import javafx.scene.paint.Color;
 import javafx.scene.text.Font;
 

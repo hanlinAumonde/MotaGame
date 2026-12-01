@@ -10,7 +10,7 @@ import com.demo.mota.engine.catalog.PlayerDefinition;
 import com.demo.mota.engine.catalog.SkillCatalog;
 import com.demo.mota.engine.catalog.SkillDefinition;
 import com.demo.mota.engine.catalog.TowerContent;
-import com.demo.mota.engine.enums.Direction;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.map.region.RegionCatalog;
 import com.demo.mota.engine.map.region.RegionInfo;
 import com.demo.mota.engine.rules.GameRules;

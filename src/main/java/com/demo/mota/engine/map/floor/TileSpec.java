@@ -1,7 +1,7 @@
 package com.demo.mota.engine.map.floor;
 
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.WallType;
+import com.demo.mota.engine.item.KeyColor;
+import com.demo.mota.engine.map.tile.WallType;
 
 import java.util.List;
 

@@ -1,17 +1,17 @@
 package com.demo.mota.engine.state.monster;
 
+import com.demo.mota.engine.GameNumber;
 import com.demo.mota.engine.battle.BattleEffect;
 import com.demo.mota.engine.battle.BattleResult;
 import com.demo.mota.engine.battle.BattleSimulator;
 import com.demo.mota.engine.battle.BattleSnapshot;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.map.GameMap;
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.StateType;
-import com.demo.mota.engine.state.AbstractCharacterState;
-import com.demo.mota.engine.GameNumber;
 import com.demo.mota.engine.skill.Skill;
 import com.demo.mota.engine.skill.effect.SkillEffectResolver;
+import com.demo.mota.engine.state.AbstractCharacterState;
 import com.demo.mota.engine.state.PlayerStateManager;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.List;
 import java.util.Map;

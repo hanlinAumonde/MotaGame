@@ -1,6 +1,5 @@
 package com.demo.mota.engine.map;
 
-import com.demo.mota.engine.enums.Direction;
 
 /**
  * 地图上的一格（不可变）：{@code x} 为列、{@code y} 为行，左上角为 (0, 0)。

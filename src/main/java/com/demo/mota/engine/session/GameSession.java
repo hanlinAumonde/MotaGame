@@ -1,10 +1,10 @@
 package com.demo.mota.engine.session;
 
+import com.demo.mota.engine.action.GameEvent;
+import com.demo.mota.engine.action.MoveHandler;
+import com.demo.mota.engine.action.MoveResult;
 import com.demo.mota.engine.catalog.TowerContent;
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.event.GameEvent;
-import com.demo.mota.engine.event.MoveHandler;
-import com.demo.mota.engine.event.MoveResult;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.map.MapManager;
 import com.demo.mota.engine.save.SaveMeta;
 import com.demo.mota.engine.snapshot.GameSnapshot;

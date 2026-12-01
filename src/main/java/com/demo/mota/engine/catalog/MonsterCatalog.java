@@ -1,8 +1,8 @@
 package com.demo.mota.engine.catalog;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.StateType;
+import com.demo.mota.engine.map.Direction;
+import com.demo.mota.engine.state.StateType;
 import com.demo.mota.engine.state.monster.Monster;
 
 import java.util.Collection;

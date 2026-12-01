@@ -1,8 +1,8 @@
 package com.demo.mota.engine.snapshot;
 
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.StateType;
+import com.demo.mota.engine.item.KeyColor;
+import com.demo.mota.engine.map.Direction;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.List;
 import java.util.Map;

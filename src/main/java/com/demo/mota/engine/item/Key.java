@@ -1,6 +1,5 @@
 package com.demo.mota.engine.item;
 
-import com.demo.mota.engine.enums.KeyColor;
 
 public final class Key extends Item {
     private final KeyColor keyColor;

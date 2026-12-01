@@ -1,12 +1,12 @@
 package com.demo.mota.engine.session;
 
 import com.demo.mota.engine.GameNumber;
+import com.demo.mota.engine.action.GameEvent.OpenKind;
+import com.demo.mota.engine.action.GameEvent;
+import com.demo.mota.engine.action.MoveResult;
 import com.demo.mota.engine.catalog.TowerContent;
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.event.GameEvent;
-import com.demo.mota.engine.event.GameEvent.OpenKind;
-import com.demo.mota.engine.event.MoveResult;
+import com.demo.mota.engine.item.KeyColor;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.map.Position;
 import com.demo.mota.engine.map.tile.BackGroundTile;
 import com.demo.mota.engine.map.tile.DoorTile;

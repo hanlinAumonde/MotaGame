@@ -6,16 +6,16 @@ import com.almasb.fxgl.app.GameSettings;
 import com.almasb.fxgl.dsl.FXGL;
 import com.almasb.fxgl.localization.Language;
 import com.almasb.fxgl.ui.DialogService;
-import com.demo.mota.app.MotaSceneFactory;
-import com.demo.mota.app.MotaScenes;
-import com.demo.mota.app.input.GameplayInput;
-import com.demo.mota.app.services.AssetService;
-import com.demo.mota.app.services.ContentService;
-import com.demo.mota.app.services.DevToolsService;
-import com.demo.mota.app.services.SessionService;
-import com.demo.mota.hud.HudModel;
-import com.demo.mota.ui.MotaLayout;
+import com.demo.mota.service.ContentService;
+import com.demo.mota.service.DevToolsService;
+import com.demo.mota.service.SessionService;
+import com.demo.mota.service.asset.AssetService;
+import com.demo.mota.ui.MotaSceneFactory;
+import com.demo.mota.ui.UiAssembly;
 import com.demo.mota.ui.dialog.MotaDialogService;
+import com.demo.mota.ui.kit.MotaLayout;
+import com.demo.mota.ui.play.GameplayInput;
+import com.demo.mota.ui.play.hud.HudModel;
 import javafx.scene.input.KeyCode;
 import javafx.scene.paint.Color;
 
@@ -32,7 +32,7 @@ import java.util.Map;
  * </pre>
  * 新开一局与读档都走 {@code startNewGame()}：会失败的准备工作（读档、按快照造一局）在调用之前做完，
  * {@link #initGame()} 只装上准备好的这一局（{@link SessionService#installPending()}），{@link #initUI()} 搭对局画面。
- * 界面的组装见 {@link MotaScenes}，对局按键见 {@link GameplayInput}。
+ * 界面的组装见 {@link UiAssembly}，对局按键见 {@link GameplayInput}。
  *
  * <p>字体、样式表、窗口图标都按 FXGL 的约定放在 {@code assets/} 下、经 {@link GameSettings} 注册。
  * {@code -Dmota.dev=true} 开启开发模式：FXGL 的开发者面板（F1）/ 控制台（F2）/ 日志；
@@ -41,7 +41,7 @@ import java.util.Map;
 public class MotaApplication extends GameApplication {
 
     /** 界面组装处：菜单由 FXGL 在服务初始化时构造，对局画面与子场景在 initInput 时装配 */
-    private final MotaScenes scenes = new MotaScenes();
+    private final UiAssembly scenes = new UiAssembly();
 
     @Override
     protected void initSettings(GameSettings settings) {

@@ -1,11 +1,11 @@
 package com.demo.mota.engine.skill.book;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.item.Equipment;
 import com.demo.mota.engine.skill.Skill;
 import com.demo.mota.engine.skill.SkillParams;
 import com.demo.mota.engine.skill.SkillType;
+import com.demo.mota.engine.state.StateType;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

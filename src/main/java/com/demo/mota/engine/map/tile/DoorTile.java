@@ -1,6 +1,6 @@
 package com.demo.mota.engine.map.tile;
 
-import com.demo.mota.engine.enums.KeyColor;
+import com.demo.mota.engine.item.KeyColor;
 import com.demo.mota.engine.map.Position;
 
 public final class DoorTile extends Tile {

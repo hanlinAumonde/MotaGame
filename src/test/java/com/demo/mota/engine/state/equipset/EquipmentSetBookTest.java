@@ -1,8 +1,8 @@
 package com.demo.mota.engine.state.equipset;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.item.Equipment;
+import com.demo.mota.engine.state.StateType;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;

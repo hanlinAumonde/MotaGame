@@ -1,10 +1,9 @@
 package com.demo.mota.ui.kit;
 
-import com.demo.mota.app.services.AssetService;
 import com.demo.mota.engine.item.Equipment;
 import com.demo.mota.engine.item.Item;
 import com.demo.mota.engine.skill.Skill;
-import com.demo.mota.ui.Fonts;
+import com.demo.mota.service.asset.AssetService;
 import javafx.scene.image.Image;
 import javafx.scene.paint.Color;
 import javafx.scene.paint.CycleMethod;

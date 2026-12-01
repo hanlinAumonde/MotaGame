@@ -1,10 +1,10 @@
 package com.demo.mota.engine.state.level;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.catalog.LevelTable;
 import com.demo.mota.engine.catalog.LevelTable.BonusDefinition;
 import com.demo.mota.engine.catalog.LevelTable.LevelDefinition;
-import com.demo.mota.engine.enums.StateType;
+import com.demo.mota.engine.catalog.LevelTable;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.ArrayList;
 import java.util.Collections;

@@ -1,12 +1,12 @@
 package com.demo.mota.engine.save;
 
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.StateType;
+import com.demo.mota.engine.item.KeyColor;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.snapshot.FloorState;
 import com.demo.mota.engine.snapshot.GameSnapshot;
 import com.demo.mota.engine.snapshot.PlayerSnapshot;
 import com.demo.mota.engine.snapshot.WorldSnapshot;
+import com.demo.mota.engine.state.StateType;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;

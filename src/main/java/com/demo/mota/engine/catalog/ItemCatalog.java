@@ -1,17 +1,17 @@
 package com.demo.mota.engine.catalog;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.item.AbilityGem;
 import com.demo.mota.engine.item.AuxiliaryItem;
 import com.demo.mota.engine.item.AuxiliaryType;
 import com.demo.mota.engine.item.Equipment;
 import com.demo.mota.engine.item.Item;
 import com.demo.mota.engine.item.Key;
+import com.demo.mota.engine.item.KeyColor;
 import com.demo.mota.engine.item.Portion;
 import com.demo.mota.engine.item.generic.FloorJumper;
 import com.demo.mota.engine.item.generic.GenericItem;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.Collection;
 import java.util.HashMap;

@@ -3,8 +3,8 @@ package com.demo.mota.engine.skill.effect.builtin;
 import com.demo.mota.engine.GameNumber;
 import com.demo.mota.engine.battle.BattleEffect;
 import com.demo.mota.engine.battle.BattleSnapshot;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.skill.effect.BattleSide;
+import com.demo.mota.engine.state.StateType;
 
 /**
  * 战前属性增减益：把某一方的某项属性改成 {@code 原值 × multiplier + flatDelta}（结果不低于 0）。

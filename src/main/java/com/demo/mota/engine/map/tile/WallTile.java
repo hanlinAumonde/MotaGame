@@ -1,6 +1,5 @@
 package com.demo.mota.engine.map.tile;
 
-import com.demo.mota.engine.enums.WallType;
 import com.demo.mota.engine.map.Position;
 
 public final class WallTile extends Tile {

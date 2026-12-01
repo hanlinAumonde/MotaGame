@@ -1,7 +1,7 @@
 package com.demo.mota.engine.item;
 
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.GameNumber;
+import com.demo.mota.engine.state.StateType;
 
 public final class AbilityGem extends Item {
     private final StateType effectedAbilityType;

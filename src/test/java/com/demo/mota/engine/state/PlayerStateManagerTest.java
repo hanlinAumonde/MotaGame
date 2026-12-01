@@ -2,9 +2,8 @@ package com.demo.mota.engine.state;
 
 import com.demo.mota.engine.GameNumber;
 import com.demo.mota.engine.catalog.TowerContent;
-import com.demo.mota.engine.enums.KeyColor;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.item.Equipment;
+import com.demo.mota.engine.item.KeyColor;
 import com.demo.mota.engine.skill.SkillCast;
 import com.demo.mota.engine.skill.preset.PresetEditResult;
 import com.demo.mota.engine.skill.preset.PresetSlotView;

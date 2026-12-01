@@ -1,7 +1,6 @@
 package com.demo.mota.engine.skill.effect.builtin;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.map.GameMap;
 import com.demo.mota.engine.skill.SkillParams;
 import com.demo.mota.engine.skill.effect.BattleSide;
@@ -9,6 +8,7 @@ import com.demo.mota.engine.skill.effect.EffectTarget;
 import com.demo.mota.engine.skill.effect.SkillEffectContext;
 import com.demo.mota.engine.skill.effect.SkillEffectProvider;
 import com.demo.mota.engine.state.AbstractCharacterState;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.function.BiConsumer;
 

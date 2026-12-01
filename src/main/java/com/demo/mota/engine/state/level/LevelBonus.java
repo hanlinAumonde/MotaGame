@@ -1,7 +1,7 @@
 package com.demo.mota.engine.state.level;
 
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.GameNumber;
+import com.demo.mota.engine.state.StateType;
 
 public record LevelBonus(StateType stat, BonusType type, int value) {
 

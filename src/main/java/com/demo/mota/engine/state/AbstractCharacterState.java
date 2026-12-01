@@ -1,8 +1,7 @@
 package com.demo.mota.engine.state;
 
 import com.demo.mota.engine.GameNumber;
-import com.demo.mota.engine.enums.Direction;
-import com.demo.mota.engine.enums.StateType;
+import com.demo.mota.engine.map.Direction;
 import com.demo.mota.engine.skill.Skill;
 import com.demo.mota.engine.skill.SkillCast;
 

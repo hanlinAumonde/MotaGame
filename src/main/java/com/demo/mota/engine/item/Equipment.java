@@ -1,8 +1,8 @@
 package com.demo.mota.engine.item;
 
-import com.demo.mota.engine.enums.StateType;
 import com.demo.mota.engine.GameNumber;
 import com.demo.mota.engine.skill.Skill;
+import com.demo.mota.engine.state.StateType;
 
 import java.util.List;
 import java.util.Map;
